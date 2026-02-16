@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ZRA PAYE Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+    <h2>ZRA PAYE Calculator</h2>
+
+    <!-- INPUT SECTION -->
+    <label for="salary">Monthly Gross Salary (ZMW)</label>
+    <input type="number" id="salary" placeholder="e.g. 8500">
+
+    <label for="allowances">Allowances (ZMW)</label>
+    <input type="number" id="allowances" placeholder="e.g. 1200">
+
+    <label for="deductions">Other Deductions (ZMW)</label>
+    <input type="number" id="deductions" placeholder="e.g. 500">
+
+    <!-- BUTTONS -->
+    <div class="button-group">
+        <button id="calculateBtn">Calculate</button>
+        <button id="resetBtn" type="reset">Reset</button>
+    </div>
+
+    <!-- RESULTS SECTION -->
+    <div class="result" id="result">
+        <h3>Results</h3>
+        <p>Gross Salary: <strong>ZMW <span id="displayGross">0.00</span></strong></p>
+        <p>PAYE: <strong>ZMW <span id="displayPAYE">0.00</span></strong></p>
+        <p>Net Salary: <strong>ZMW <span id="displayNet">0.00</span></strong></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
